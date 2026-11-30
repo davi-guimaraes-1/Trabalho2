@@ -1,8 +1,8 @@
 #ifndef LOCADORA_H
 #define LOCADORA_H
-#define MAX_LOCACOES 15
-#define MAX_CATEGORIAS 3
-#define MAX_VEICULOS 10
+#define MAX_LOCACOES 1000
+#define MAX_CATEGORIAS 10
+#define MAX_VEICULOS 100
 #endif
 
 typedef struct {
