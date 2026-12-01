@@ -1,7 +1,7 @@
 /* TRABALHO DE ALGORITMOS E ESTRUTURAS DE DADOS
    NOME DO SISTEMA DESENVOLVIDO: Locadora de Carros
    COMPONENTES: Davi Guimarães, Gustavo Brzesky, Henrique Paiva
-   DATA: (data da última alteração) */
+   DATA: 30/11/2026 */
 
 #include <stdio.h>
 #include <locale.h>
